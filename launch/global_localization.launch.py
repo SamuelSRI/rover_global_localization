@@ -29,7 +29,7 @@ def generate_launch_description():
         output="screen",
         parameters=[navsat_config],
         remappings=[
-            ("imu", "/imu/raw"),
+            ("imu", "/imu/data"),
             ("gps/fix", "/gps/fix"),
             ("odometry/filtered", "/odometry/local"),
             ("odometry/gps", "/odometry/gps"),
